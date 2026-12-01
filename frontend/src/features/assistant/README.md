@@ -59,7 +59,7 @@ Os imports internos são relativos, então o módulo não depende do alias `@/` 
 
 ## Estilos
 
-Os estilos são um CSS Module: as classes recebem nomes únicos no build. Assim, um `.btn-primary` ou `.field` do site não afeta o chat, e o chat não afeta o site. As variáveis de cor ficam na `.root` do widget, então não sobrescrevem as do site. A paleta e as fontes seguem o layout da área logada: Inter e Sora vêm das variáveis `--font-inter` e `--font-sora` do layout raiz, com fallback para a fonte do sistema.
+Os estilos são um CSS Module: as classes recebem nomes únicos no build. Assim, um `.btn-primary` ou `.field` do site não afeta o chat, e o chat não afeta o site. As variáveis de cor ficam na `.root` do widget, então não sobrescrevem as do site. A paleta e as fontes seguem o layout da área logada: Inter e Yanone Kaffeesatz vêm das variáveis `--font-inter` e `--font-yanone` do layout raiz, com fallback para a fonte do sistema.
 
 Use as classes sempre por `cx("nome-da-classe")`. Em desenvolvimento, um nome que não existe no CSS quebra na hora, em vez de sumir o estilo em silêncio.
 

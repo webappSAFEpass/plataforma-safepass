@@ -1,7 +1,7 @@
 /* Estilos do widget do assistente (CSS Module: classes com escopo, sem colidir com o site que o hospeda).
    Use as classes via `cx()` (./cx.ts). Os tokens ficam em .root, não em :root, para não sobrescrever
-   as variáveis do site. Paleta, raios e fontes seguem o layout da área logada (Inter no texto, Sora nos títulos,
-   via --font-inter/--font-sora do layout raiz, com fallback do sistema). */
+   as variáveis do site. Paleta, raios e fontes seguem o layout da área logada (Inter no texto, Yanone Kaffeesatz nos títulos,
+   via --font-inter/--font-yanone do layout raiz, com fallback do sistema). */
 
 .root {
   --radius: 0.85rem;
@@ -12,7 +12,7 @@
 
   --font-body: var(--font-inter, ui-sans-serif), ui-sans-serif, system-ui, sans-serif;
   --font-heading:
-    var(--font-sora, var(--font-inter, ui-sans-serif)), ui-sans-serif, system-ui, sans-serif;
+    var(--font-yanone, var(--font-inter, ui-sans-serif)), ui-sans-serif, system-ui, sans-serif;
 
   --background: #ffffff;
   --foreground: #3f6886;
