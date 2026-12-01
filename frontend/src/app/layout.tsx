@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Inter, Yanone_Kaffeesatz } from "next/font/google";
 
 import { Providers } from "@/app/providers";
 import { Toaster } from "@/components/ui/sonner";
@@ -7,10 +7,10 @@ import { Toaster } from "@/components/ui/sonner";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const sora = Sora({
+// Fonte de títulos do manual de marca (a mesma do "pass" da logo), como no front do Squad 23.
+const yanone = Yanone_Kaffeesatz({
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  variable: "--font-sora",
+  variable: "--font-yanone",
   display: "swap",
 });
 
@@ -28,7 +28,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${inter.variable} ${sora.variable}`}>
+    <html lang="pt-BR" className={`${inter.variable} ${yanone.variable}`}>
       <body>
         <Providers>{children}</Providers>
         <Toaster />
